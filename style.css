@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    height: 100vh;
+}
+
+.container {
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 150px 1fr 150px;
+    grid-template-rows: 80px 1fr 60px;
+    grid-template-areas:
+        "nav header header"
+        "nav articles ads"
+        "nav footer ads";
+    gap: 15px;
+    padding: 15px;
+    background-color: white;
+}
+
+.navigation {
+    grid-area: nav;
+    background-color: #95ff24;
+    padding: 20px;
+    color: black;
+}
+
+.header {
+    grid-area: header;
+    background-color: #95ff24;
+    padding: 20px;
+    color: black;
+}
+
+.articles {
+    grid-area: articles;
+    background-color: #95ff24;
+    padding: 20px;
+    color: black;
+}
+
+.ads {
+    grid-area: ads;
+    background-color: #95ff24;
+    padding: 20px;
+    color: black;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: #95ff24;
+    padding: 20px;
+    color: black;
+}
